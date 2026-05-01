@@ -1,2 +1,2 @@
 a = "Welcome to MLOps playlist"
-b = "Welcome to the tech world"
+b = "Welcom to the tech worrld"
