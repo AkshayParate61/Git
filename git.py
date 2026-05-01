@@ -5,3 +5,5 @@ c = "something"
 
 print(a)
 print(b)
+
+str1 = "Please share your new thoughs"
